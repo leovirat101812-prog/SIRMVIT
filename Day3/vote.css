@@ -1,0 +1,24 @@
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOED5HnasvvuTS5MQJcpIs0kzUGIQ-yKHdH9nVeXQcIQDppdKivcaCUy8&s");
+    text-align: center;
+    background-size: 10px;
+    padding: 100px;
+    border: 10px bisque;
+}
+.vote{
+    background-color: rgba(22, 22, 23, 0.616);
+    height: 200px;
+    width: 450px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 30px;
+}
+h1{
+    color: coral;
+
+}
+button{
+    margin: 20px;
+    border-radius: 20px;
+    background-color: #6ddeb9;
+}
